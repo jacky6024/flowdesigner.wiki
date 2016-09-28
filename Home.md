@@ -5,11 +5,8 @@
 
 # 使用
 使用设计器，第一步是需要添加节点，比如下面的代码当中就可以添加一个Start节点,
-`/**`
- `* Created by Jacky.gao on 2016/7/12.`
- `*/`
 `import {Node} from 'flowdesigner';`
-`export default class StartNode extends Node{`
+`export default class StartNode extends Node{``
     `getSvgIcon(){`
         `return 'start.svg';`
     `}`
